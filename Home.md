@@ -6,6 +6,7 @@ Instead of using area or color to represent data dimensions with hexbins, Civili
 * How could roads / paths be used to represent data?
 * How could different players be used? As a representation of categorical data? 
 * How could data over time be represented? Moving around units? Cities being created and destroyed?
+* How could Fog of War be incorporated? As a way to filter data? Direct attention? 
 * How could interaction be handled? Would it feel like playing Civ?
 * Would the mental translation be too painful between what the civ sprites are and what data they represent? Would a legend be enough?
 * Will Edward Tufte send data viz hitmen after us?
